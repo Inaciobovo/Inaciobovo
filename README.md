@@ -8,7 +8,7 @@
 *Transformo problemas reais de negócio em sistemas, automações e dados que geram resultado.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO-AQUI/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inaciobovo26@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inaciobovopessoal@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Inaciobovo)
 
 </div>
@@ -86,4 +86,4 @@ Projeto acadêmico para controle de entradas, saídas, lucros e despesas de ativ
 
 Estou aberto a conexões, trocas sobre tecnologia e oportunidades como **Desenvolvedor Back-end / Full-stack Júnior**, além de parcerias em projetos.
 
-📧 [inaciobovo26@gmail.com](mailto:inaciobovo26@gmail.com) · 💬 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO-AQUI/)
+📧 [inaciobovopessoal@gmail.com](mailto:inaciobovopessoal@gmail.com) · 💬 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO-AQUI/)
